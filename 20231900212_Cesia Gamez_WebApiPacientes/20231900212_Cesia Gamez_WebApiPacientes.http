@@ -1,0 +1,6 @@
+@_20231900212_Cesia_Gamez_WebApiPacientes_HostAddress = http://localhost:5126
+
+GET {{_20231900212_Cesia_Gamez_WebApiPacientes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
